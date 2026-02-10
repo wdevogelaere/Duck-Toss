@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ethereum": {
+      "command": "node /path/to/.ethereum-mcp/dist/index.js",
+      "env": {
+        "ETHERSCAN_API_KEY": "YOUR_ETHERSCAN_API_KEY"
+      }
+    }
+  },
+  "imports": []
+}
